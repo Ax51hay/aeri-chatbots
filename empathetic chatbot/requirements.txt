@@ -1,0 +1,6 @@
+Flask
+scikit-learn
+nltk
+numpy
+scipy
+better-profanity
